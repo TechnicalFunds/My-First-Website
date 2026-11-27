@@ -16,9 +16,16 @@ function updateFieldError(field) {
     error.hidden = false;
 }
 
-contactForm.addEventListener("invalid", (event) => {
-    updateFieldError(event.target);
-}, true);
+contactForm.addEventListener("submit", (event) => {
+    const fields = contactForm.querySelectorAll("input[required], textarea[required]");
+    fields.forEach(updateFieldError);
+
+    const firstInvalidField = Array.from(fields).find((field) => !field.validity.valid);
+    if (firstInvalidField) {
+        event.preventDefault();
+        firstInvalidField.focus();
+    }
+});
 
 contactForm.addEventListener("input", (event) => {
     if (event.target.getAttribute("aria-invalid") === "true") {
