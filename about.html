@@ -33,6 +33,24 @@
             <p>I really care about the natural world. Insects and marine wildlife are some of my favorite areas of study.</p>
         </section>
 
+        <section aria-labelledby="learning-list-heading">
+            <h2 id="learning-list-heading">Animals I want to learn about</h2>
+            <p>Add an animal to your personal learning list.</p>
+            <form id="learning-form">
+                <label for="animal-input">Animal name</label>
+                <input id="animal-input" name="animal" class="interactive-input" maxlength="80" required>
+                <button class="button" type="submit">Add animal</button>
+            </form>
+            <p id="learning-list-status" aria-live="polite"></p>
+            <ul id="learning-list" aria-label="Animals to learn about"></ul>
+        </section>
+
+        <section aria-labelledby="spider-fact-heading">
+            <h2 id="spider-fact-heading">A jumping spider fact</h2>
+            <p id="spider-fact" aria-live="polite">Jumping spiders use excellent vision to spot and follow their prey.</p>
+            <button class="button" id="fact-button" type="button">Show another fact</button>
+        </section>
+
         <section aria-labelledby="interest-heading">
             <h2 id="interest-heading">What interests me</h2>
             <p>Learning about insects and marine animals interests me a lot. I like seeing how we depend on them and finding ways to help protect them.</p>
@@ -102,34 +120,6 @@
     <footer>
         <p>&copy; 2026 Ryan. Thanks for stopping by.</p>
     </footer>
-    <script>
-        const contactForm = document.querySelector("form");
-
-        function updateFieldError(field) {
-            const error = document.getElementById(`${field.id.replace("contact-", "")}-error`);
-            if (field.validity.valid) {
-                field.removeAttribute("aria-invalid");
-                error.hidden = true;
-                error.textContent = "";
-                return;
-            }
-
-            field.setAttribute("aria-invalid", "true");
-            error.textContent = field.validity.valueMissing
-                ? "Please complete this field."
-                : "Please enter a valid email address.";
-            error.hidden = false;
-        }
-
-        contactForm.addEventListener("invalid", (event) => {
-            updateFieldError(event.target);
-        }, true);
-
-        contactForm.addEventListener("input", (event) => {
-            if (event.target.getAttribute("aria-invalid") === "true") {
-                updateFieldError(event.target);
-            }
-        });
-    </script>
+    <script src="about.js"></script>
 </body>
 </html>

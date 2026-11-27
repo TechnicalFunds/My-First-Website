@@ -113,6 +113,28 @@ textarea[aria-invalid="true"] {
     border-color: var(--color-navy);
 }
 
+.interactive-input.has-content {
+    border-color: var(--color-coral);
+    background-color: #fff3ee;
+}
+
+#learning-list {
+    padding-left: var(--space-3);
+}
+
+#learning-list li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-2);
+    margin-bottom: var(--space-1);
+}
+
+.remove-item {
+    flex-shrink: 0;
+    padding: 0 var(--space-1);
+}
+
 .field-error {
     display: block;
     width: fit-content;
