@@ -29,6 +29,22 @@
             <p><a class="button" href="projects.html">Explore my projects</a></p>
         </section>
 
+        <section aria-labelledby="weather-heading">
+            <h2 id="weather-heading">Current weather</h2>
+            <p>Look up current conditions for a city.</p>
+            <form id="weather-form" novalidate>
+                <label for="weather-city">City or town</label>
+                <input id="weather-city" name="city" type="text" maxlength="100" autocomplete="address-level2" required>
+                <button class="button" type="submit">Get weather</button>
+            </form>
+            <p id="weather-status" role="status" aria-live="polite"></p>
+            <div id="weather-result" hidden>
+                <h3 id="weather-location"></h3>
+                <p id="weather-details"></p>
+            </div>
+            <p>Weather data provided by <a href="https://open-meteo.com/">Open-Meteo</a>.</p>
+        </section>
+
         <section aria-labelledby="featured-heading">
             <h2 id="featured-heading">A little about this site</h2>
             <p>This is a home for the projects I'm proud of and what interests me personally.</p>
@@ -40,5 +56,6 @@
     <footer>
         <p>&copy; 2026 Ryan. Thanks for stopping by.</p>
     </footer>
+    <script src="weather.js"></script>
 </body>
 </html>
