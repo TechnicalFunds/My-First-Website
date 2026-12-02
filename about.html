@@ -105,6 +105,12 @@
                         <span class="field-error" id="email-error" role="alert" hidden></span>
                     </p>
                     <p>
+                        <label for="contact-subject">Subject</label><br>
+                        <input id="contact-subject" name="subject" required aria-describedby="subject-hint subject-error">
+                        <span id="subject-hint">Required.</span>
+                        <span class="field-error" id="subject-error" role="alert" hidden></span>
+                    </p>
+                    <p>
                         <label for="contact-message">Message</label><br>
                         <textarea id="contact-message" name="message" rows="5" required aria-describedby="message-hint message-error"></textarea>
                         <span id="message-hint">Required.</span>
