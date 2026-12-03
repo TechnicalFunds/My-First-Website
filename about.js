@@ -28,8 +28,12 @@ contactForm.addEventListener("submit", (event) => {
 });
 
 contactForm.addEventListener("input", (event) => {
-    if (event.target.getAttribute("aria-invalid") === "true") {
-        updateFieldError(event.target);
+    const field = event.target;
+    if (field.getAttribute("aria-invalid") === "true") {
+        const error = document.getElementById(`${field.id.replace("contact-", "")}-error`);
+        field.removeAttribute("aria-invalid");
+        error.hidden = true;
+        error.textContent = "";
     }
 });
 
