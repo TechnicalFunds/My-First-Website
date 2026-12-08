@@ -8,9 +8,10 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <header>
         <p>Ryan's Page</p>
         <nav aria-label="Main navigation">
@@ -22,7 +23,7 @@
         </nav>
     </header>
 
-    <main>
+    <main id="main-content">
         <header>
             <h1>Projects / Work</h1>
             <p>I'm building this site to practice web design and share what I'm learning.</p>
@@ -46,12 +47,19 @@
                 <p><a class="button" href="index.html">Visit the homepage</a></p>
             </section>
 
-            <section aria-labelledby="future-projects-heading">
-                <h2 id="future-projects-heading">Future project ideas</h2>
-                <article class="project-card" aria-labelledby="web-game-heading">
-                    <h3 id="web-game-heading">A web game</h3>
-                    <p>Maybe I'll make a web game... who knows</p>
+            <section aria-labelledby="skills-heading">
+                <h2 id="skills-heading">Weather Lookup</h2>
+                <article class="project-card" aria-labelledby="weather-details-heading">
+                    <h3 id="weather-details-heading">Live current conditions</h3>
+                    <p>This homepage feature converts a city name into geographic coordinates, retrieves live weather from Open-Meteo, and presents temperature, conditions, humidity, and wind.</p>
+                    <h3>Skills demonstrated</h3>
+                    <ul>
+                        <li>JavaScript fetch requests and asynchronous error handling.</li>
+                        <li>Accessible status updates and keyboard-operable form controls.</li>
+                        <li>Live DOM updates based on API results.</li>
+                    </ul>
                 </article>
+                <p><a class="button" href="index.html#weather-heading">Try the weather lookup</a></p>
             </section>
         </div>
     </main>
